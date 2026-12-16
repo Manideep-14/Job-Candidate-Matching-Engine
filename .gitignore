@@ -13,7 +13,6 @@ env/
 .env.*
 
 # Private/raw datasets
-data/raw/
 *.xlsx
 *.xls
 
@@ -25,9 +24,16 @@ data/raw/
 # Temporary and backup files
 *.bak
 *_backup.py
-data/
+data/processed/
 results/
 
 # Jupyter temporary files
 .ipynb_checkpoints/
 notebooks/
+
+# Keep raw data private except approved project datasets
+data/raw/*
+!data/raw/feedback.csv
+!data/raw/job_descriptions.csv
+!data/raw/skill_pairs_labeled.csv
+!data/raw/skill_lexicon.csv

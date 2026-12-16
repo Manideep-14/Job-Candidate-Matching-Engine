@@ -1,0 +1,401 @@
+feedback_text,sentiment,label,group_id
+The HR team did not answer my questions. I was dissatisfied with the communication.,negative,0,negative_5
+I appreciated the constructive feedback after the interview. The experience met my expectations.,positive,1,positive_10
+The hiring team communicated expectations effectively. The team handled everything effectively.,positive,1,positive_16
+The interview questions were relevant to my experience. The experience met my expectations.,positive,1,positive_17
+The HR team did not answer my questions. The process was stressful and inefficient.,negative,0,negative_5
+I received no updates after submitting my application. The team handled everything poorly.,negative,0,negative_3
+I enjoyed interacting with the interview panel. Everything went well.,positive,1,positive_20
+The interview schedule was convenient and punctual. The process was handled professionally.,positive,1,positive_13
+The technical interview was unfair and unrelated to the role. I had a frustrating experience.,negative,0,negative_6
+I never received feedback after the interview. I would not recommend this process.,negative,0,negative_10
+I enjoyed interacting with the interview panel. The process was handled professionally.,positive,1,positive_20
+The company treated candidates disrespectfully. I did not receive proper support.,negative,0,negative_11
+The job responsibilities were explained clearly. The team handled everything effectively.,positive,1,positive_4
+The salary and benefits were not explained properly. The team handled everything poorly.,negative,0,negative_14
+The overall candidate experience was disappointing. I had a frustrating experience.,negative,0,negative_15
+The interview questions were irrelevant to my skills. The communication was very poor.,negative,0,negative_17
+The HR team was helpful and answered my questions. I would recommend this recruitment process.,positive,1,positive_5
+The interviewer was rude and unprofessional. I had a frustrating experience.,negative,0,negative_2
+I appreciated the constructive feedback after the interview. I was happy with the communication.,positive,1,positive_10
+The technical interview was challenging but fair. I would recommend this recruitment process.,positive,1,positive_6
+The recruiter provided incorrect information. The process did not meet my expectations.,negative,0,negative_8
+The interview questions were relevant to my experience. I was happy with the communication.,positive,1,positive_17
+The technical interview was unfair and unrelated to the role. The process did not meet my expectations.,negative,0,negative_6
+The recruiter provided useful information about the role. I had a pleasant experience.,positive,1,positive_8
+The recruitment process was smooth and communication was excellent. I was happy with the communication.,positive,1,positive_1
+The application process was simple and convenient. The team handled everything effectively.,positive,1,positive_7
+I enjoyed interacting with the interview panel. The team handled everything effectively.,positive,1,positive_20
+The recruitment process was smooth and communication was excellent. The process was handled professionally.,positive,1,positive_1
+The interview questions were irrelevant to my skills. I had a frustrating experience.,negative,0,negative_17
+The recruitment staff were unhelpful. I would not recommend this process.,negative,0,negative_18
+The technical interview was unfair and unrelated to the role. I was dissatisfied with the communication.,negative,0,negative_6
+The technical interview was unfair and unrelated to the role. The experience was disappointing.,negative,0,negative_6
+The HR team did not answer my questions. The communication was very poor.,negative,0,negative_5
+The recruitment process was confusing and poorly organised. I was dissatisfied with the communication.,negative,0,negative_1
+The technical interview was challenging but fair. I appreciated the support provided.,positive,1,positive_6
+The job responsibilities were explained clearly. The experience met my expectations.,positive,1,positive_4
+The hiring team communicated poorly. The communication was very poor.,negative,0,negative_16
+The interview panel seemed unprepared. I was unhappy with the experience.,negative,0,negative_9
+The technical interview was challenging but fair. I was happy with the communication.,positive,1,positive_6
+The HR team did not answer my questions. The experience was disappointing.,negative,0,negative_5
+The company provided a misleading job description. The process was stressful and inefficient.,negative,0,negative_19
+The interview panel seemed unprepared. I was dissatisfied with the communication.,negative,0,negative_9
+The job responsibilities were unclear and misleading. I was unhappy with the experience.,negative,0,negative_4
+The company provided a misleading job description. I was unhappy with the experience.,negative,0,negative_19
+I received timely updates about my application. I was happy with the communication.,positive,1,positive_3
+The salary and benefits were not explained properly. The process did not meet my expectations.,negative,0,negative_14
+The HR team did not answer my questions. I was unhappy with the experience.,negative,0,negative_5
+I appreciated the constructive feedback after the interview. I had a pleasant experience.,positive,1,positive_10
+The interview schedule was repeatedly delayed. I would not recommend this process.,negative,0,negative_13
+The overall candidate experience was very positive. I would recommend this recruitment process.,positive,1,positive_15
+The recruitment staff were supportive throughout. I appreciated the support provided.,positive,1,positive_18
+The application process was simple and convenient. The process was clear and efficient.,positive,1,positive_7
+The hiring team communicated poorly. The process did not meet my expectations.,negative,0,negative_16
+The HR team was helpful and answered my questions. I appreciated the support provided.,positive,1,positive_5
+I received no updates after submitting my application. I had a frustrating experience.,negative,0,negative_3
+The overall candidate experience was very positive. The experience met my expectations.,positive,1,positive_15
+The interviewer was rude and unprofessional. The experience was disappointing.,negative,0,negative_2
+The recruiter provided useful information about the role. I appreciated the support provided.,positive,1,positive_8
+The recruitment staff were unhelpful. The communication was very poor.,negative,0,negative_18
+The salary and benefits were not explained properly. I did not receive proper support.,negative,0,negative_14
+The interview panel was friendly and well prepared. The team handled everything effectively.,positive,1,positive_9
+The company provided a misleading job description. I did not receive proper support.,negative,0,negative_19
+I received timely updates about my application. The process was clear and efficient.,positive,1,positive_3
+The recruiter provided useful information about the role. The process was handled professionally.,positive,1,positive_8
+The company provided a clear job description. Everything went well.,positive,1,positive_19
+The job responsibilities were explained clearly. I was satisfied with the experience.,positive,1,positive_4
+The interview schedule was repeatedly delayed. The process was stressful and inefficient.,negative,0,negative_13
+The recruiter explained the salary and benefits clearly. Everything went well.,positive,1,positive_14
+The interview schedule was convenient and punctual. I had a pleasant experience.,positive,1,positive_13
+The interview schedule was convenient and punctual. I would recommend this recruitment process.,positive,1,positive_13
+The HR team did not answer my questions. The team handled everything poorly.,negative,0,negative_5
+The salary and benefits were not explained properly. The experience was disappointing.,negative,0,negative_14
+The interviewer was professional and made me comfortable. Everything went well.,positive,1,positive_2
+The application process was simple and convenient. I appreciated the support provided.,positive,1,positive_7
+The overall candidate experience was disappointing. I did not receive proper support.,negative,0,negative_15
+The overall candidate experience was disappointing. I was dissatisfied with the communication.,negative,0,negative_15
+The interview panel seemed unprepared. The communication was very poor.,negative,0,negative_9
+The application process was simple and convenient. The experience met my expectations.,positive,1,positive_7
+The interview questions were relevant to my experience. The process was handled professionally.,positive,1,positive_17
+The interview panel was friendly and well prepared. I appreciated the support provided.,positive,1,positive_9
+The hiring team communicated expectations effectively. The experience met my expectations.,positive,1,positive_16
+The interview schedule was convenient and punctual. Everything went well.,positive,1,positive_13
+The salary and benefits were not explained properly. I was unhappy with the experience.,negative,0,negative_14
+I received no updates after submitting my application. I did not receive proper support.,negative,0,negative_3
+I received no updates after submitting my application. I was unhappy with the experience.,negative,0,negative_3
+The recruiter provided useful information about the role. The experience met my expectations.,positive,1,positive_8
+The company treated candidates with respect. The process was clear and efficient.,positive,1,positive_11
+The recruitment process was confusing and poorly organised. The experience was disappointing.,negative,0,negative_1
+The job responsibilities were explained clearly. I had a pleasant experience.,positive,1,positive_4
+The interviewer was rude and unprofessional. The process did not meet my expectations.,negative,0,negative_2
+The application process was difficult and frustrating. The team handled everything poorly.,negative,0,negative_7
+The job responsibilities were unclear and misleading. The process did not meet my expectations.,negative,0,negative_4
+The salary and benefits were not explained properly. The process was stressful and inefficient.,negative,0,negative_14
+The interview questions were relevant to my experience. I had a pleasant experience.,positive,1,positive_17
+The interview questions were relevant to my experience. I appreciated the support provided.,positive,1,positive_17
+I appreciated the constructive feedback after the interview. I would recommend this recruitment process.,positive,1,positive_10
+The interview panel was friendly and well prepared. I was happy with the communication.,positive,1,positive_9
+The hiring team communicated poorly. The process was stressful and inefficient.,negative,0,negative_16
+The selection process lacked transparency. The team handled everything poorly.,negative,0,negative_12
+The recruitment staff were supportive throughout. Everything went well.,positive,1,positive_18
+The company treated candidates with respect. Everything went well.,positive,1,positive_11
+The hiring team communicated expectations effectively. I was happy with the communication.,positive,1,positive_16
+The recruitment staff were unhelpful. The experience was disappointing.,negative,0,negative_18
+I never received feedback after the interview. The experience was disappointing.,negative,0,negative_10
+I received no updates after submitting my application. The process was stressful and inefficient.,negative,0,negative_3
+The company provided a clear job description. The team handled everything effectively.,positive,1,positive_19
+The recruitment process was smooth and communication was excellent. I had a pleasant experience.,positive,1,positive_1
+The HR team did not answer my questions. The process did not meet my expectations.,negative,0,negative_5
+The recruiter explained the salary and benefits clearly. I was happy with the communication.,positive,1,positive_14
+I received no updates after submitting my application. The process did not meet my expectations.,negative,0,negative_3
+I never received feedback after the interview. The communication was very poor.,negative,0,negative_10
+The hiring team communicated poorly. I did not receive proper support.,negative,0,negative_16
+The interviewer was rude and unprofessional. The team handled everything poorly.,negative,0,negative_2
+The interview panel seemed unprepared. The experience was disappointing.,negative,0,negative_9
+The recruiter explained the salary and benefits clearly. I would recommend this recruitment process.,positive,1,positive_14
+I appreciated the constructive feedback after the interview. The process was clear and efficient.,positive,1,positive_10
+The interviewer was professional and made me comfortable. I was satisfied with the experience.,positive,1,positive_2
+The application process was difficult and frustrating. The communication was very poor.,negative,0,negative_7
+The interview schedule was repeatedly delayed. I was unhappy with the experience.,negative,0,negative_13
+The application process was simple and convenient. I was happy with the communication.,positive,1,positive_7
+The selection process lacked transparency. The experience was disappointing.,negative,0,negative_12
+The recruitment process was smooth and communication was excellent. The process was clear and efficient.,positive,1,positive_1
+I had a frustrating experience with the interview panel. I had a frustrating experience.,negative,0,negative_20
+The interview panel seemed unprepared. The process did not meet my expectations.,negative,0,negative_9
+The company treated candidates with respect. I was happy with the communication.,positive,1,positive_11
+The overall candidate experience was very positive. I was happy with the communication.,positive,1,positive_15
+The recruitment staff were supportive throughout. The team handled everything effectively.,positive,1,positive_18
+The selection process was transparent and organised. I would recommend this recruitment process.,positive,1,positive_12
+The interviewer was professional and made me comfortable. I was happy with the communication.,positive,1,positive_2
+The technical interview was unfair and unrelated to the role. I was unhappy with the experience.,negative,0,negative_6
+The selection process was transparent and organised. The team handled everything effectively.,positive,1,positive_12
+The HR team did not answer my questions. I had a frustrating experience.,negative,0,negative_5
+The recruiter provided incorrect information. The team handled everything poorly.,negative,0,negative_8
+The hiring team communicated expectations effectively. I had a pleasant experience.,positive,1,positive_16
+The salary and benefits were not explained properly. The communication was very poor.,negative,0,negative_14
+I had a frustrating experience with the interview panel. The experience was disappointing.,negative,0,negative_20
+The hiring team communicated expectations effectively. The process was handled professionally.,positive,1,positive_16
+The hiring team communicated poorly. I would not recommend this process.,negative,0,negative_16
+The company provided a clear job description. The experience met my expectations.,positive,1,positive_19
+The recruitment staff were unhelpful. I was unhappy with the experience.,negative,0,negative_18
+The salary and benefits were not explained properly. I was dissatisfied with the communication.,negative,0,negative_14
+The company treated candidates with respect. I would recommend this recruitment process.,positive,1,positive_11
+I enjoyed interacting with the interview panel. I was satisfied with the experience.,positive,1,positive_20
+I received timely updates about my application. I appreciated the support provided.,positive,1,positive_3
+The recruitment staff were unhelpful. The process was stressful and inefficient.,negative,0,negative_18
+The interview schedule was repeatedly delayed. I was dissatisfied with the communication.,negative,0,negative_13
+The company treated candidates with respect. I appreciated the support provided.,positive,1,positive_11
+The recruitment process was confusing and poorly organised. The process did not meet my expectations.,negative,0,negative_1
+I appreciated the constructive feedback after the interview. Everything went well.,positive,1,positive_10
+The interview questions were irrelevant to my skills. I would not recommend this process.,negative,0,negative_17
+The hiring team communicated expectations effectively. I was satisfied with the experience.,positive,1,positive_16
+The recruiter provided incorrect information. I had a frustrating experience.,negative,0,negative_8
+The HR team was helpful and answered my questions. The team handled everything effectively.,positive,1,positive_5
+The company treated candidates with respect. The experience met my expectations.,positive,1,positive_11
+The hiring team communicated expectations effectively. The process was clear and efficient.,positive,1,positive_16
+The application process was simple and convenient. The process was handled professionally.,positive,1,positive_7
+The recruitment process was confusing and poorly organised. I had a frustrating experience.,negative,0,negative_1
+The overall candidate experience was very positive. I had a pleasant experience.,positive,1,positive_15
+The overall candidate experience was very positive. The process was clear and efficient.,positive,1,positive_15
+The company treated candidates disrespectfully. I was unhappy with the experience.,negative,0,negative_11
+The job responsibilities were unclear and misleading. The team handled everything poorly.,negative,0,negative_4
+The recruitment process was confusing and poorly organised. I was unhappy with the experience.,negative,0,negative_1
+The selection process lacked transparency. I did not receive proper support.,negative,0,negative_12
+I never received feedback after the interview. The team handled everything poorly.,negative,0,negative_10
+The application process was simple and convenient. Everything went well.,positive,1,positive_7
+The recruiter explained the salary and benefits clearly. I was satisfied with the experience.,positive,1,positive_14
+The recruitment staff were supportive throughout. I would recommend this recruitment process.,positive,1,positive_18
+The interview panel was friendly and well prepared. The experience met my expectations.,positive,1,positive_9
+The recruitment process was smooth and communication was excellent. The team handled everything effectively.,positive,1,positive_1
+The interview questions were irrelevant to my skills. I was dissatisfied with the communication.,negative,0,negative_17
+The recruitment staff were supportive throughout. I had a pleasant experience.,positive,1,positive_18
+The company provided a misleading job description. I would not recommend this process.,negative,0,negative_19
+I never received feedback after the interview. I had a frustrating experience.,negative,0,negative_10
+The interviewer was professional and made me comfortable. The team handled everything effectively.,positive,1,positive_2
+The recruitment staff were unhelpful. The team handled everything poorly.,negative,0,negative_18
+The recruiter provided incorrect information. The process was stressful and inefficient.,negative,0,negative_8
+The recruitment staff were supportive throughout. I was happy with the communication.,positive,1,positive_18
+The application process was difficult and frustrating. The process was stressful and inefficient.,negative,0,negative_7
+The overall candidate experience was very positive. I was satisfied with the experience.,positive,1,positive_15
+The application process was difficult and frustrating. I would not recommend this process.,negative,0,negative_7
+The application process was difficult and frustrating. I had a frustrating experience.,negative,0,negative_7
+The interview panel was friendly and well prepared. The process was clear and efficient.,positive,1,positive_9
+The company treated candidates disrespectfully. The communication was very poor.,negative,0,negative_11
+The application process was difficult and frustrating. The experience was disappointing.,negative,0,negative_7
+The overall candidate experience was disappointing. The communication was very poor.,negative,0,negative_15
+The job responsibilities were explained clearly. Everything went well.,positive,1,positive_4
+The selection process was transparent and organised. I appreciated the support provided.,positive,1,positive_12
+The recruiter explained the salary and benefits clearly. The process was handled professionally.,positive,1,positive_14
+The overall candidate experience was disappointing. The process did not meet my expectations.,negative,0,negative_15
+The HR team did not answer my questions. I would not recommend this process.,negative,0,negative_5
+The company treated candidates disrespectfully. I had a frustrating experience.,negative,0,negative_11
+The recruitment staff were supportive throughout. I was satisfied with the experience.,positive,1,positive_18
+The company treated candidates with respect. The process was handled professionally.,positive,1,positive_11
+The hiring team communicated poorly. The team handled everything poorly.,negative,0,negative_16
+The company provided a clear job description. The process was handled professionally.,positive,1,positive_19
+The interview schedule was repeatedly delayed. The team handled everything poorly.,negative,0,negative_13
+The hiring team communicated poorly. I was unhappy with the experience.,negative,0,negative_16
+The interview schedule was repeatedly delayed. The communication was very poor.,negative,0,negative_13
+The overall candidate experience was disappointing. The experience was disappointing.,negative,0,negative_15
+The application process was difficult and frustrating. I was dissatisfied with the communication.,negative,0,negative_7
+The technical interview was challenging but fair. The experience met my expectations.,positive,1,positive_6
+I never received feedback after the interview. The process was stressful and inefficient.,negative,0,negative_10
+The HR team did not answer my questions. I did not receive proper support.,negative,0,negative_5
+The job responsibilities were unclear and misleading. I had a frustrating experience.,negative,0,negative_4
+The application process was simple and convenient. I had a pleasant experience.,positive,1,positive_7
+The HR team was helpful and answered my questions. The process was handled professionally.,positive,1,positive_5
+I had a frustrating experience with the interview panel. I did not receive proper support.,negative,0,negative_20
+The interview schedule was convenient and punctual. I was satisfied with the experience.,positive,1,positive_13
+The interview questions were relevant to my experience. The team handled everything effectively.,positive,1,positive_17
+The interviewer was rude and unprofessional. I was unhappy with the experience.,negative,0,negative_2
+The recruiter provided incorrect information. I would not recommend this process.,negative,0,negative_8
+I enjoyed interacting with the interview panel. The process was clear and efficient.,positive,1,positive_20
+The application process was difficult and frustrating. I did not receive proper support.,negative,0,negative_7
+The selection process lacked transparency. I had a frustrating experience.,negative,0,negative_12
+The interviewer was professional and made me comfortable. I had a pleasant experience.,positive,1,positive_2
+The recruitment process was confusing and poorly organised. The team handled everything poorly.,negative,0,negative_1
+The interview schedule was convenient and punctual. The experience met my expectations.,positive,1,positive_13
+The company provided a clear job description. I had a pleasant experience.,positive,1,positive_19
+I received timely updates about my application. I was satisfied with the experience.,positive,1,positive_3
+I received timely updates about my application. Everything went well.,positive,1,positive_3
+The overall candidate experience was very positive. I appreciated the support provided.,positive,1,positive_15
+I received no updates after submitting my application. The experience was disappointing.,negative,0,negative_3
+The interviewer was professional and made me comfortable. The experience met my expectations.,positive,1,positive_2
+The application process was simple and convenient. I was satisfied with the experience.,positive,1,positive_7
+The interview panel seemed unprepared. The team handled everything poorly.,negative,0,negative_9
+The recruitment process was confusing and poorly organised. The process was stressful and inefficient.,negative,0,negative_1
+The interviewer was rude and unprofessional. I would not recommend this process.,negative,0,negative_2
+I received no updates after submitting my application. The communication was very poor.,negative,0,negative_3
+I appreciated the constructive feedback after the interview. The process was handled professionally.,positive,1,positive_10
+The company treated candidates disrespectfully. The process was stressful and inefficient.,negative,0,negative_11
+The recruitment process was smooth and communication was excellent. The experience met my expectations.,positive,1,positive_1
+The selection process lacked transparency. The communication was very poor.,negative,0,negative_12
+The interview panel was friendly and well prepared. The process was handled professionally.,positive,1,positive_9
+The hiring team communicated expectations effectively. I would recommend this recruitment process.,positive,1,positive_16
+The recruitment process was smooth and communication was excellent. Everything went well.,positive,1,positive_1
+The company provided a misleading job description. I was dissatisfied with the communication.,negative,0,negative_19
+I never received feedback after the interview. The process did not meet my expectations.,negative,0,negative_10
+The selection process lacked transparency. I would not recommend this process.,negative,0,negative_12
+I enjoyed interacting with the interview panel. I was happy with the communication.,positive,1,positive_20
+The selection process lacked transparency. I was unhappy with the experience.,negative,0,negative_12
+The HR team was helpful and answered my questions. I was satisfied with the experience.,positive,1,positive_5
+The recruiter provided incorrect information. I was unhappy with the experience.,negative,0,negative_8
+I appreciated the constructive feedback after the interview. I appreciated the support provided.,positive,1,positive_10
+The job responsibilities were explained clearly. I was happy with the communication.,positive,1,positive_4
+The technical interview was challenging but fair. Everything went well.,positive,1,positive_6
+The hiring team communicated expectations effectively. I appreciated the support provided.,positive,1,positive_16
+The technical interview was unfair and unrelated to the role. The communication was very poor.,negative,0,negative_6
+The interview questions were relevant to my experience. I would recommend this recruitment process.,positive,1,positive_17
+The interviewer was rude and unprofessional. I did not receive proper support.,negative,0,negative_2
+The recruiter provided useful information about the role. The process was clear and efficient.,positive,1,positive_8
+The interview questions were relevant to my experience. Everything went well.,positive,1,positive_17
+The application process was difficult and frustrating. The process did not meet my expectations.,negative,0,negative_7
+I received timely updates about my application. I had a pleasant experience.,positive,1,positive_3
+The job responsibilities were unclear and misleading. The experience was disappointing.,negative,0,negative_4
+The interview schedule was convenient and punctual. I was happy with the communication.,positive,1,positive_13
+I appreciated the constructive feedback after the interview. I was satisfied with the experience.,positive,1,positive_10
+The technical interview was unfair and unrelated to the role. The process was stressful and inefficient.,negative,0,negative_6
+The interview panel seemed unprepared. The process was stressful and inefficient.,negative,0,negative_9
+The recruitment process was smooth and communication was excellent. I was satisfied with the experience.,positive,1,positive_1
+The interview schedule was repeatedly delayed. I did not receive proper support.,negative,0,negative_13
+The interview panel was friendly and well prepared. Everything went well.,positive,1,positive_9
+I received no updates after submitting my application. I would not recommend this process.,negative,0,negative_3
+The overall candidate experience was disappointing. I was unhappy with the experience.,negative,0,negative_15
+I had a frustrating experience with the interview panel. The team handled everything poorly.,negative,0,negative_20
+The interview questions were irrelevant to my skills. I was unhappy with the experience.,negative,0,negative_17
+The selection process lacked transparency. I was dissatisfied with the communication.,negative,0,negative_12
+The technical interview was challenging but fair. The team handled everything effectively.,positive,1,positive_6
+The recruitment process was smooth and communication was excellent. I appreciated the support provided.,positive,1,positive_1
+The interview schedule was convenient and punctual. The team handled everything effectively.,positive,1,positive_13
+The job responsibilities were unclear and misleading. I was dissatisfied with the communication.,negative,0,negative_4
+I enjoyed interacting with the interview panel. I appreciated the support provided.,positive,1,positive_20
+I enjoyed interacting with the interview panel. I had a pleasant experience.,positive,1,positive_20
+The job responsibilities were explained clearly. The process was handled professionally.,positive,1,positive_4
+The interview questions were irrelevant to my skills. The process did not meet my expectations.,negative,0,negative_17
+The interview questions were irrelevant to my skills. The experience was disappointing.,negative,0,negative_17
+The recruiter provided useful information about the role. The team handled everything effectively.,positive,1,positive_8
+The technical interview was challenging but fair. The process was clear and efficient.,positive,1,positive_6
+I received timely updates about my application. The experience met my expectations.,positive,1,positive_3
+The HR team was helpful and answered my questions. The process was clear and efficient.,positive,1,positive_5
+The technical interview was unfair and unrelated to the role. I would not recommend this process.,negative,0,negative_6
+The application process was difficult and frustrating. I was unhappy with the experience.,negative,0,negative_7
+The recruiter provided useful information about the role. Everything went well.,positive,1,positive_8
+I had a frustrating experience with the interview panel. The process did not meet my expectations.,negative,0,negative_20
+The salary and benefits were not explained properly. I had a frustrating experience.,negative,0,negative_14
+The recruitment process was confusing and poorly organised. The communication was very poor.,negative,0,negative_1
+The interviewer was rude and unprofessional. I was dissatisfied with the communication.,negative,0,negative_2
+The recruiter explained the salary and benefits clearly. The experience met my expectations.,positive,1,positive_14
+The recruiter provided incorrect information. I did not receive proper support.,negative,0,negative_8
+The recruitment staff were unhelpful. I did not receive proper support.,negative,0,negative_18
+The interview schedule was convenient and punctual. The process was clear and efficient.,positive,1,positive_13
+I had a frustrating experience with the interview panel. I would not recommend this process.,negative,0,negative_20
+The overall candidate experience was disappointing. The team handled everything poorly.,negative,0,negative_15
+The recruiter provided useful information about the role. I would recommend this recruitment process.,positive,1,positive_8
+The job responsibilities were unclear and misleading. The communication was very poor.,negative,0,negative_4
+The recruitment process was confusing and poorly organised. I would not recommend this process.,negative,0,negative_1
+The technical interview was unfair and unrelated to the role. I did not receive proper support.,negative,0,negative_6
+I never received feedback after the interview. I was dissatisfied with the communication.,negative,0,negative_10
+The company treated candidates disrespectfully. The experience was disappointing.,negative,0,negative_11
+I never received feedback after the interview. I was unhappy with the experience.,negative,0,negative_10
+The company treated candidates with respect. The team handled everything effectively.,positive,1,positive_11
+The job responsibilities were explained clearly. I would recommend this recruitment process.,positive,1,positive_4
+The recruiter explained the salary and benefits clearly. I had a pleasant experience.,positive,1,positive_14
+The recruitment process was confusing and poorly organised. I did not receive proper support.,negative,0,negative_1
+The interview questions were relevant to my experience. I was satisfied with the experience.,positive,1,positive_17
+The company provided a misleading job description. The experience was disappointing.,negative,0,negative_19
+The selection process was transparent and organised. I had a pleasant experience.,positive,1,positive_12
+I received timely updates about my application. The team handled everything effectively.,positive,1,positive_3
+The interview questions were relevant to my experience. The process was clear and efficient.,positive,1,positive_17
+The interview questions were irrelevant to my skills. The team handled everything poorly.,negative,0,negative_17
+The interview panel seemed unprepared. I did not receive proper support.,negative,0,negative_9
+The recruiter explained the salary and benefits clearly. The team handled everything effectively.,positive,1,positive_14
+I had a frustrating experience with the interview panel. I was dissatisfied with the communication.,negative,0,negative_20
+The job responsibilities were unclear and misleading. The process was stressful and inefficient.,negative,0,negative_4
+The interview schedule was repeatedly delayed. The experience was disappointing.,negative,0,negative_13
+I had a frustrating experience with the interview panel. The communication was very poor.,negative,0,negative_20
+The recruiter provided incorrect information. The experience was disappointing.,negative,0,negative_8
+The interview panel was friendly and well prepared. I had a pleasant experience.,positive,1,positive_9
+The selection process lacked transparency. The process did not meet my expectations.,negative,0,negative_12
+The job responsibilities were explained clearly. The process was clear and efficient.,positive,1,positive_4
+The recruiter explained the salary and benefits clearly. The process was clear and efficient.,positive,1,positive_14
+The company treated candidates with respect. I had a pleasant experience.,positive,1,positive_11
+The company provided a clear job description. I was satisfied with the experience.,positive,1,positive_19
+The company provided a clear job description. I was happy with the communication.,positive,1,positive_19
+The interview panel was friendly and well prepared. I would recommend this recruitment process.,positive,1,positive_9
+The company provided a clear job description. The process was clear and efficient.,positive,1,positive_19
+The job responsibilities were unclear and misleading. I would not recommend this process.,negative,0,negative_4
+The recruitment staff were unhelpful. The process did not meet my expectations.,negative,0,negative_18
+The hiring team communicated poorly. The experience was disappointing.,negative,0,negative_16
+The technical interview was challenging but fair. I was satisfied with the experience.,positive,1,positive_6
+The company provided a misleading job description. The team handled everything poorly.,negative,0,negative_19
+The overall candidate experience was disappointing. I would not recommend this process.,negative,0,negative_15
+The overall candidate experience was very positive. The team handled everything effectively.,positive,1,positive_15
+The selection process was transparent and organised. The process was clear and efficient.,positive,1,positive_12
+I received timely updates about my application. I would recommend this recruitment process.,positive,1,positive_3
+The job responsibilities were explained clearly. I appreciated the support provided.,positive,1,positive_4
+I appreciated the constructive feedback after the interview. The team handled everything effectively.,positive,1,positive_10
+I never received feedback after the interview. I did not receive proper support.,negative,0,negative_10
+The company provided a clear job description. I appreciated the support provided.,positive,1,positive_19
+The selection process lacked transparency. The process was stressful and inefficient.,negative,0,negative_12
+The interview schedule was repeatedly delayed. The process did not meet my expectations.,negative,0,negative_13
+The hiring team communicated expectations effectively. Everything went well.,positive,1,positive_16
+The interview panel seemed unprepared. I would not recommend this process.,negative,0,negative_9
+The HR team was helpful and answered my questions. Everything went well.,positive,1,positive_5
+I enjoyed interacting with the interview panel. I would recommend this recruitment process.,positive,1,positive_20
+The application process was simple and convenient. I would recommend this recruitment process.,positive,1,positive_7
+The recruiter provided incorrect information. The communication was very poor.,negative,0,negative_8
+The job responsibilities were unclear and misleading. I did not receive proper support.,negative,0,negative_4
+I received timely updates about my application. The process was handled professionally.,positive,1,positive_3
+The recruiter explained the salary and benefits clearly. I appreciated the support provided.,positive,1,positive_14
+The company treated candidates disrespectfully. I was dissatisfied with the communication.,negative,0,negative_11
+The recruitment staff were supportive throughout. The process was clear and efficient.,positive,1,positive_18
+The company provided a clear job description. I would recommend this recruitment process.,positive,1,positive_19
+The HR team was helpful and answered my questions. I was happy with the communication.,positive,1,positive_5
+I enjoyed interacting with the interview panel. The experience met my expectations.,positive,1,positive_20
+The company provided a misleading job description. The process did not meet my expectations.,negative,0,negative_19
+I had a frustrating experience with the interview panel. I was unhappy with the experience.,negative,0,negative_20
+The recruitment staff were supportive throughout. The process was handled professionally.,positive,1,positive_18
+The selection process was transparent and organised. Everything went well.,positive,1,positive_12
+The recruiter provided useful information about the role. I was happy with the communication.,positive,1,positive_8
+The interview questions were irrelevant to my skills. I did not receive proper support.,negative,0,negative_17
+The recruitment staff were supportive throughout. The experience met my expectations.,positive,1,positive_18
+The company provided a misleading job description. The communication was very poor.,negative,0,negative_19
+The hiring team communicated poorly. I had a frustrating experience.,negative,0,negative_16
+The interview panel was friendly and well prepared. I was satisfied with the experience.,positive,1,positive_9
+The recruitment process was smooth and communication was excellent. I would recommend this recruitment process.,positive,1,positive_1
+The overall candidate experience was very positive. The process was handled professionally.,positive,1,positive_15
+The company treated candidates disrespectfully. The process did not meet my expectations.,negative,0,negative_11
+I received no updates after submitting my application. I was dissatisfied with the communication.,negative,0,negative_3
+The selection process was transparent and organised. The process was handled professionally.,positive,1,positive_12
+The interviewer was rude and unprofessional. The communication was very poor.,negative,0,negative_2
+The company provided a misleading job description. I had a frustrating experience.,negative,0,negative_19
+The hiring team communicated poorly. I was dissatisfied with the communication.,negative,0,negative_16
+The salary and benefits were not explained properly. I would not recommend this process.,negative,0,negative_14
+The interview questions were irrelevant to my skills. The process was stressful and inefficient.,negative,0,negative_17
+The company treated candidates with respect. I was satisfied with the experience.,positive,1,positive_11
+The interview panel seemed unprepared. I had a frustrating experience.,negative,0,negative_9
+The interviewer was professional and made me comfortable. I would recommend this recruitment process.,positive,1,positive_2
+The company treated candidates disrespectfully. The team handled everything poorly.,negative,0,negative_11
+The technical interview was unfair and unrelated to the role. The team handled everything poorly.,negative,0,negative_6
+The selection process was transparent and organised. I was happy with the communication.,positive,1,positive_12
+The selection process was transparent and organised. I was satisfied with the experience.,positive,1,positive_12
+The HR team was helpful and answered my questions. I had a pleasant experience.,positive,1,positive_5
+The interviewer was professional and made me comfortable. I appreciated the support provided.,positive,1,positive_2
+The interviewer was professional and made me comfortable. The process was clear and efficient.,positive,1,positive_2
+The interviewer was rude and unprofessional. The process was stressful and inefficient.,negative,0,negative_2
+The company treated candidates disrespectfully. I would not recommend this process.,negative,0,negative_11
+The HR team was helpful and answered my questions. The experience met my expectations.,positive,1,positive_5
+The recruiter provided incorrect information. I was dissatisfied with the communication.,negative,0,negative_8
+I had a frustrating experience with the interview panel. The process was stressful and inefficient.,negative,0,negative_20
+The overall candidate experience was disappointing. The process was stressful and inefficient.,negative,0,negative_15
+The technical interview was challenging but fair. The process was handled professionally.,positive,1,positive_6
+The recruitment staff were unhelpful. I had a frustrating experience.,negative,0,negative_18
+The recruiter provided useful information about the role. I was satisfied with the experience.,positive,1,positive_8
+The selection process was transparent and organised. The experience met my expectations.,positive,1,positive_12
+The interview schedule was convenient and punctual. I appreciated the support provided.,positive,1,positive_13
+The overall candidate experience was very positive. Everything went well.,positive,1,positive_15
+The recruitment staff were unhelpful. I was dissatisfied with the communication.,negative,0,negative_18
+The interviewer was professional and made me comfortable. The process was handled professionally.,positive,1,positive_2
+The technical interview was challenging but fair. I had a pleasant experience.,positive,1,positive_6
+The interview schedule was repeatedly delayed. I had a frustrating experience.,negative,0,negative_13

@@ -1,0 +1,101 @@
+skill1,skill2,label
+ML,Machine Learning,1
+Py,Python,1
+MS Excel,Excel,1
+Microsoft Excel,Excel,1
+PowerBI,Power BI,1
+Microsoft PowerPoint,PowerPoint,1
+JS,JavaScript,1
+ReactJS,React,1
+NodeJS,Node.js,1
+CPP,C++,1
+C sharp,C#,1
+Structured Query Language,SQL,1
+NLP,Natural Language Processing,1
+AI,Artificial Intelligence,1
+DL,Deep Learning,1
+CV,Computer Vision,1
+SKLearn,Scikit-learn,1
+Tensor Flow,TensorFlow,1
+Py Torch,PyTorch,1
+Num py,NumPy,1
+Power BI,Power BI,1
+Data Analytics,Data Analysis,1
+Statistical Analysis,Statistics,1
+MS Excel,Microsoft Excel,1
+Talent Acquisition,Recruitment,1
+HR,Human Resources,1
+Team Leadership,Leadership,1
+Verbal Communication,Communication,1
+Adobe Photoshop,Photoshop,1
+Adobe Illustrator,Illustrator,1
+Data Visualisation,Data Visualization,1
+Project Management,Project Management,1
+Financial Analysis,Financial Analysis,1
+Customer Service,Customer Service,1
+Business Development,Business Development,1
+Risk Management,Risk Management,1
+Healthcare Administration,Healthcare Administration,1
+Patient Records,Patient Records,1
+Graphic Design,Graphic Design,1
+Bookkeeping,Bookkeeping,1
+Data Science,Data Science,1
+Data Analysis,Data Analysis,1
+Java,Java,1
+Tableau,Tableau,1
+Pandas,Pandas,1
+Matplotlib,Matplotlib,1
+GitHub,Git,1
+Auditing,Auditing,1
+Budgeting,Budgeting,1
+Forecasting,Forecasting,1
+Python,Java,0
+Python,SQL,0
+Java,JavaScript,0
+C++,C#,0
+HTML,CSS,0
+React,Angular,0
+Node.js,Python,0
+Machine Learning,Deep Learning,0
+Artificial Intelligence,Data Analysis,0
+NLP,Computer Vision,0
+TensorFlow,PyTorch,0
+Pandas,NumPy,0
+Excel,Tableau,0
+Power BI,Photoshop,0
+Statistics,Accounting,0
+Financial Analysis,Graphic Design,0
+Recruitment,Marketing,0
+Leadership,Communication,0
+Sales,Banking,0
+Auditing,Bookkeeping,0
+Budgeting,Forecasting,0
+Healthcare Administration,Human Resources,0
+Patient Records,Customer Service,0
+Risk Management,Project Management,0
+Data Science,Graphic Design,0
+SQL,NoSQL,0
+Git,GitHub Actions,0
+Python,JavaScript,0
+C,C++,0
+CSS,SCSS,0
+Tableau,Power BI,0
+Photoshop,Illustrator,0
+Marketing,Sales,0
+Accounting,Banking,0
+Recruitment,Payroll,0
+Data Visualization,Data Cleaning,0
+Deep Learning,Statistics,0
+Machine Learning,Data Mining,0
+Excel,Access,0
+Communication,Negotiation,0
+Forecasting,Financial Modelling,0
+Python,PyTorch,0
+NumPy,Pandas,0
+HTML,JavaScript,0
+React,Node.js,0
+Bookkeeping,Auditing,0
+Customer Service,Client Management,0
+Business Development,Project Management,0
+Computer Vision,Natural Language Processing,0
+Artificial Intelligence,Statistics,0
