@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Private/raw datasets
+data/raw/
+*.xlsx
+*.xls
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary and backup files
+*.bak
+*_backup.py
+data/
+results/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+notebooks/
