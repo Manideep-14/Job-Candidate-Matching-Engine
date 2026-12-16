@@ -55,3 +55,7 @@ results/*
 !results/word2vec_svm_confusion_matrix.png
 !results/tfidf_nn_confusion_matrix.png
 !results/word2vec_nn_confusion_matrix.png
+
+# Include project notebooks
+!notebooks/
+!notebooks/*.ipynb
