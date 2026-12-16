@@ -1,0 +1,101 @@
+skill1,skill2,label,jaccard_score,levenshtein_score,jaccard_prediction,levenshtein_prediction
+ML,Machine Learning,1,0.047619047619047616,0.125,0,0
+Py,Python,1,0.2,0.33333333333333337,0,0
+MS Excel,Excel,1,0.5454545454545454,0.625,1,1
+Microsoft Excel,Excel,1,0.3333333333333333,0.33333333333333337,0,0
+PowerBI,Power BI,1,0.5833333333333334,0.875,1,1
+Microsoft PowerPoint,PowerPoint,1,0.4782608695652174,0.5,0,1
+JS,JavaScript,1,0.06666666666666667,0.19999999999999996,0,0
+ReactJS,React,1,0.45454545454545453,0.7142857142857143,0,1
+NodeJS,Node.js,1,0.5454545454545454,0.8571428571428572,1,1
+CPP,C++,1,0.1111111111111111,0.33333333333333337,0,0
+C sharp,C#,1,0.08333333333333333,0.1428571428571429,0,0
+Structured Query Language,SQL,1,0.03225806451612903,0.12,0,0
+NLP,Natural Language Processing,1,0.030303030303030304,0.11111111111111116,0,0
+AI,Artificial Intelligence,1,0.03571428571428571,0.08695652173913049,0,0
+DL,Deep Learning,1,0.05555555555555555,0.15384615384615385,0,0
+CV,Computer Vision,1,0.05,0.1333333333333333,0,0
+SKLearn,Scikit-learn,1,0.375,0.6363636363636364,0,1
+Tensor Flow,TensorFlow,1,0.6666666666666666,0.9090909090909091,1,1
+Py Torch,PyTorch,1,0.5833333333333334,0.875,1,1
+Num py,NumPy,1,0.5,0.8333333333333334,1,1
+Power BI,Power BI,1,1.0,1.0,1,1
+Data Analytics,Data Analysis,1,0.55,0.8571428571428572,1,1
+Statistical Analysis,Statistics,1,0.4166666666666667,0.5,0,1
+MS Excel,Microsoft Excel,1,0.35,0.5333333333333333,0,1
+Talent Acquisition,Recruitment,1,0.06451612903225806,0.2777777777777778,0,0
+HR,Human Resources,1,0.05,0.1333333333333333,0,0
+Team Leadership,Leadership,1,0.6111111111111112,0.6666666666666667,1,1
+Verbal Communication,Communication,1,0.6086956521739131,0.65,1,1
+Adobe Photoshop,Photoshop,1,0.5555555555555556,0.6,1,1
+Adobe Illustrator,Illustrator,1,0.6,0.6470588235294117,1,1
+Data Visualisation,Data Visualization,1,0.7391304347826086,0.9444444444444444,1,1
+Project Management,Project Management,1,1.0,1.0,1,1
+Financial Analysis,Financial Analysis,1,1.0,1.0,1,1
+Customer Service,Customer Service,1,1.0,1.0,1,1
+Business Development,Business Development,1,1.0,1.0,1,1
+Risk Management,Risk Management,1,1.0,1.0,1,1
+Healthcare Administration,Healthcare Administration,1,1.0,1.0,1,1
+Patient Records,Patient Records,1,1.0,1.0,1,1
+Graphic Design,Graphic Design,1,1.0,1.0,1,1
+Bookkeeping,Bookkeeping,1,1.0,1.0,1,1
+Data Science,Data Science,1,1.0,1.0,1,1
+Data Analysis,Data Analysis,1,1.0,1.0,1,1
+Java,Java,1,1.0,1.0,1,1
+Tableau,Tableau,1,1.0,1.0,1,1
+Pandas,Pandas,1,1.0,1.0,1,1
+Matplotlib,Matplotlib,1,1.0,1.0,1,1
+GitHub,Git,1,0.3,0.5,0,1
+Auditing,Auditing,1,1.0,1.0,1,1
+Budgeting,Budgeting,1,1.0,1.0,1,1
+Forecasting,Forecasting,1,1.0,1.0,1,1
+Python,Java,0,0.0,0.0,0,0
+Python,SQL,0,0.0,0.0,0,0
+Java,JavaScript,0,0.2857142857142857,0.4,0,0
+C++,C#,0,0.125,0.33333333333333337,0,0
+HTML,CSS,0,0.0,0.0,0,0
+React,Angular,0,0.0,0.0,0,0
+Node.js,Python,0,0.0,0.0,0,0
+Machine Learning,Deep Learning,0,0.375,0.5625,0,1
+Artificial Intelligence,Data Analysis,0,0.0,0.21739130434782605,0,0
+NLP,Computer Vision,0,0.0,0.06666666666666665,0,0
+TensorFlow,PyTorch,0,0.0,0.19999999999999996,0,0
+Pandas,NumPy,0,0.0,0.0,0,0
+Excel,Tableau,0,0.0,0.1428571428571429,0,0
+Power BI,Photoshop,0,0.05,0.2222222222222222,0,0
+Statistics,Accounting,0,0.0,0.19999999999999996,0,0
+Financial Analysis,Graphic Design,0,0.0,0.2222222222222222,0,0
+Recruitment,Marketing,0,0.0,0.2727272727272727,0,0
+Leadership,Communication,0,0.0,0.07692307692307687,0,0
+Sales,Banking,0,0.0,0.1428571428571429,0,0
+Auditing,Bookkeeping,0,0.15,0.2727272727272727,0,0
+Budgeting,Forecasting,0,0.2,0.36363636363636365,0,0
+Healthcare Administration,Human Resources,0,0.023255813953488372,0.16000000000000003,0,0
+Patient Records,Customer Service,0,0.0,0.1875,0,0
+Risk Management,Project Management,0,0.4230769230769231,0.6666666666666667,0,1
+Data Science,Graphic Design,0,0.0,0.1428571428571429,0,0
+SQL,NoSQL,0,0.3333333333333333,0.6,0,1
+Git,GitHub Actions,0,0.16666666666666666,0.2142857142857143,0,0
+Python,JavaScript,0,0.0,0.0,0,0
+C,C++,0,0.14285714285714285,0.33333333333333337,0,0
+CSS,SCSS,0,0.375,0.75,0,1
+Tableau,Power BI,0,0.0,0.0,0,0
+Photoshop,Illustrator,0,0.0,0.18181818181818177,0,0
+Marketing,Sales,0,0.0,0.2222222222222222,0,0
+Accounting,Banking,0,0.16666666666666666,0.4,0,0
+Recruitment,Payroll,0,0.0,0.09090909090909094,0,0
+Data Visualization,Data Cleaning,0,0.16666666666666666,0.4444444444444444,0,0
+Deep Learning,Statistics,0,0.0,0.07692307692307687,0,0
+Machine Learning,Data Mining,0,0.14814814814814814,0.375,0,0
+Excel,Access,0,0.0,0.33333333333333337,0,0
+Communication,Negotiation,0,0.21739130434782608,0.46153846153846156,0,0
+Forecasting,Financial Modelling,0,0.13333333333333333,0.3157894736842105,0,0
+Python,PyTorch,0,0.21428571428571427,0.4285714285714286,0,0
+NumPy,Pandas,0,0.0,0.0,0,0
+HTML,JavaScript,0,0.0,0.0,0,0
+React,Node.js,0,0.0,0.1428571428571429,0,0
+Bookkeeping,Auditing,0,0.15,0.2727272727272727,0,0
+Customer Service,Client Management,0,0.029411764705882353,0.17647058823529416,0,0
+Business Development,Project Management,0,0.10526315789473684,0.30000000000000004,0,0
+Computer Vision,Natural Language Processing,0,0.0,0.18518518518518523,0,0
+Artificial Intelligence,Statistics,0,0.0,0.26086956521739135,0,0

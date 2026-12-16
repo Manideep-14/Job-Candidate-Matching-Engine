@@ -25,7 +25,6 @@ env/
 *.bak
 *_backup.py
 data/processed/
-results/
 
 # Jupyter temporary files
 .ipynb_checkpoints/
@@ -37,3 +36,22 @@ data/raw/*
 !data/raw/job_descriptions.csv
 !data/raw/skill_pairs_labeled.csv
 !data/raw/skill_lexicon.csv
+
+# Keep results private except approved aggregate outputs
+results/*
+!results/ranking_summary.csv
+!results/ranking_metrics_by_job.csv
+!results/word2vec_comparison.csv
+!results/skill_matching_results.csv
+!results/svm_comparison.csv
+!results/svm_hyperparameter_results.csv
+!results/neural_network_results.csv
+!results/sentiment_model_comparison.csv
+!results/svm_loss_curve.png
+!results/neural_network_loss_curve.png
+!results/neural_network_confusion_matrix.png
+!results/sentiment_nn_loss_curve.png
+!results/tfidf_svm_confusion_matrix.png
+!results/word2vec_svm_confusion_matrix.png
+!results/tfidf_nn_confusion_matrix.png
+!results/word2vec_nn_confusion_matrix.png
